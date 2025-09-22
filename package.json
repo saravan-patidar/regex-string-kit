@@ -1,0 +1,25 @@
+{
+  "name": "regex-string-kit",
+  "version": "1.0.2",
+  "description": "A simple toolkit for common regex-based string utilities.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "regex",
+    "string-utils",
+    "typescript",
+    "npm-package",
+    "npm i regex-toolkit",
+    "toolkit"
+  ],
+  "author": "Saravan Patidar",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^24.5.2",
+    "typescript": "^5.9.2"
+  }
+}
